@@ -1,0 +1,5 @@
+With The Rapidly changing nature of the media around the world, Newstimes Network is trying to establish new authentic standards of journalism while saving the traditional and state of the Art Format. In Our Network, with the fortnightly magazines of Hindi and English as well as International, National, Regional and Urban Areas as well as the collection of news from small to local areas and in efforts to make a large- scale communication platforms News Portal and Web TV.
+  
+India's most popular Hindi News platform [http://www.newstimes.co.in/](Newstimes) offers you all Live Updates from your city in form of Text, Video and Photo Galleries Exclusively. In this Hindi News Web Portal we serve you all information from 12 states and 30 major cities. You can also read Newstimes Hindi Portal of your own city.
+
+Apart from Hindi we have exclusive content of English Languages as well. We follow changes of digital world by giving special coverage of Youth Fashion, Bollywood, Trends, Union Budget 2018 and All sports events.
